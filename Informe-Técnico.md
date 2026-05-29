@@ -49,3 +49,30 @@ Para evitar la ambigüedad técnica provocada por los sufijos automáticos (_x e
 
  El archivo resultante se exportó en formato CSV a la ruta datos finales denominandolo ecosistema_consolidado.csv.
 
+
+**Breve Descripción de las Visualizaciones Generadas**
+
+Para realizar las visualizaciones de los datos se diseñó un set de visualizaciones orientadas a diferentes niveles de toma de decisiones:
+
+Exploración Dinámica: Análisis dinámico embebido directamente en el notebook de desarrollo. Facilita la exploración en vivo por parte del usuario seleccionando variables para obtener un resultado grafico.
+
+Distribución de Densidad Territorial: Gráfico de barras horizontales de carácter ejecutivo que filtra y expone el "Top 10" de parroquias con mayor concentración de emprendedores. Cuenta con etiquetas de datos explícitas y un degradado para denotar la densidad en base a otro campo dimensional.
+
+Análisis de concentración: Gráfico de barras que muestra el volumen total de transacciones según su estado (Registrado, Asistido, Cancelado), lo que permite analizar el interés real en las actividades.
+
+
+**Conclusiones**
+
+* Eficiencia de Recursos: Reducción de costos de adquisiciónen herramientas de analítica, aprovechando las ventajas ofrecidad por las diferentes librerías disponibles.
+
+* Resultados para la toma de decisiones: Datos analizados serviran para planificar nuevos servicios, enfocar mejor los recursos y mejorar las prestaciones ofrecidas.
+
+* Evolución: El dataset consolidado puede crecer al integrarse con otros conjuntos de datos que permitan realizar análisis en otros ejes.
+
+
+
+
+    
+
+
+
