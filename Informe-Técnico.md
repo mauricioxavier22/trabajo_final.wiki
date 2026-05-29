@@ -50,7 +50,7 @@ Para evitar la ambigüedad técnica provocada por los sufijos automáticos (_x e
  El archivo resultante se exportó en formato CSV a la ruta datos finales denominandolo ecosistema_consolidado.csv.
 
 
-**Breve Descripción de las Visualizaciones Generadas**
+**5. Breve Descripción de las Visualizaciones Generadas**
 
 Para realizar las visualizaciones de los datos se diseñó un set de visualizaciones orientadas a diferentes niveles de toma de decisiones:
 
@@ -61,7 +61,7 @@ Distribución de Densidad Territorial: Gráfico de barras horizontales de carác
 Análisis de concentración: Gráfico de barras que muestra el volumen total de transacciones según su estado (Registrado, Asistido, Cancelado), lo que permite analizar el interés real en las actividades.
 
 
-**Conclusiones**
+**6. Conclusiones**
 
 * Eficiencia de Recursos: Reducción de costos de adquisiciónen herramientas de analítica, aprovechando las ventajas ofrecidad por las diferentes librerías disponibles.
 
