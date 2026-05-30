@@ -1,3 +1,7 @@
+Proyecto final 
+Materia: Herramientas para Inteligencia Artificial
+Alumno: Mauricio Becerra 
+
 **Informe Técnico: Análisis y consolidación de datos del Ecosistema de Emprendimiento**
 
 **1. Introducción**
