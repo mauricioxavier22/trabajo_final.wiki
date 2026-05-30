@@ -70,9 +70,16 @@ Análisis de concentración: Gráfico de barras que muestra el volumen total de 
 * Evolución: El dataset consolidado puede crecer al integrarse con otros conjuntos de datos que permitan realizar análisis en otros ejes.
 
 
+6. Bibliografía
 
+IO tools (2026) 
+https://pandas.pydata.org/docs/user_guide/io.html
 
-    
+Working in notebooks (2026)
+https://docs.bokeh.org/en/latest/docs/user_guide/output/jupyter.html 
+
+Matplotlib: Visualization with Python. (2026)
+https://matplotlib.org/stable/contents.html    
 
 
 
