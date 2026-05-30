@@ -70,7 +70,7 @@ Análisis de concentración: Gráfico de barras que muestra el volumen total de 
 * Evolución: El dataset consolidado puede crecer al integrarse con otros conjuntos de datos que permitan realizar análisis en otros ejes.
 
 
-6. Bibliografía
+**7. Bibliografía**
 
 IO tools (2026) 
 https://pandas.pydata.org/docs/user_guide/io.html
